@@ -1,0 +1,143 @@
+{
+  "selected_model_description": "LinearSVC(C=5.0, class_weight=None)",
+  "selected_model_params": {
+    "kind": "linear_svc",
+    "C": 5.0,
+    "class_weight": null
+  },
+  "calibration_method": "Platt scaling (CalibratedClassifierCV sigmoid, cv=3)",
+  "feature_config": {
+    "model_name": "facebook/esm2_t6_8M_UR50D",
+    "max_residues_per_window": 1022,
+    "long_seq_strategy": "chunk",
+    "batch_size": 8,
+    "pooling": "residue_mean",
+    "embedding_dim": 16
+  },
+  "validation_search_results": [
+    {
+      "name": "LinearSVC(C=5.0, class_weight=None)",
+      "val_accuracy": 1.0,
+      "val_f1": 1.0,
+      "val_roc_auc": 1.0
+    },
+    {
+      "name": "LinearSVC(C=5.0, class_weight=balanced)",
+      "val_accuracy": 1.0,
+      "val_f1": 1.0,
+      "val_roc_auc": 1.0
+    },
+    {
+      "name": "LinearSVC(C=1.0, class_weight=None)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.991
+    },
+    {
+      "name": "LinearSVC(C=1.0, class_weight=balanced)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.991
+    },
+    {
+      "name": "SVC_RBF(C=5.0, class_weight=None)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.9819
+    },
+    {
+      "name": "SVC_RBF(C=5.0, class_weight=balanced)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.9819
+    },
+    {
+      "name": "SVC_RBF(C=1.0, class_weight=None)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.9729
+    },
+    {
+      "name": "SVC_RBF(C=1.0, class_weight=balanced)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.9638
+    },
+    {
+      "name": "SVC_RBF(C=0.5, class_weight=balanced)",
+      "val_accuracy": 0.9667,
+      "val_f1": 0.96,
+      "val_roc_auc": 0.9593
+    },
+    {
+      "name": "LinearSVC(C=0.01, class_weight=None)",
+      "val_accuracy": 0.9333,
+      "val_f1": 0.9231,
+      "val_roc_auc": 0.9638
+    },
+    {
+      "name": "LinearSVC(C=0.1, class_weight=None)",
+      "val_accuracy": 0.9,
+      "val_f1": 0.8889,
+      "val_roc_auc": 0.9819
+    },
+    {
+      "name": "LinearSVC(C=0.1, class_weight=balanced)",
+      "val_accuracy": 0.9,
+      "val_f1": 0.8889,
+      "val_roc_auc": 0.9819
+    },
+    {
+      "name": "LinearSVC(C=0.01, class_weight=balanced)",
+      "val_accuracy": 0.8333,
+      "val_f1": 0.8276,
+      "val_roc_auc": 0.9638
+    },
+    {
+      "name": "SVC_RBF(C=0.5, class_weight=None)",
+      "val_accuracy": 0.7667,
+      "val_f1": 0.6316,
+      "val_roc_auc": 0.9593
+    }
+  ],
+  "validation_metrics": {
+    "n_samples": 30,
+    "accuracy": 0.9667,
+    "precision": 1.0,
+    "recall": 0.9231,
+    "f1_score": 0.96,
+    "confusion_matrix": [
+      [
+        17,
+        0
+      ],
+      [
+        1,
+        12
+      ]
+    ],
+    "classification_report_text": "              precision    recall  f1-score   support\n\n   Insoluble     0.9444    1.0000    0.9714        17\n     Soluble     1.0000    0.9231    0.9600        13\n\n    accuracy                         0.9667        30\n   macro avg     0.9722    0.9615    0.9657        30\nweighted avg     0.9685    0.9667    0.9665        30\n",
+    "roc_auc": 0.9819,
+    "brier_score": 0.0775
+  },
+  "test_metrics": {
+    "n_samples": 30,
+    "accuracy": 0.9,
+    "precision": 1.0,
+    "recall": 0.7273,
+    "f1_score": 0.8421,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "classification_report_text": "              precision    recall  f1-score   support\n\n   Insoluble     0.8636    1.0000    0.9268        19\n     Soluble     1.0000    0.7273    0.8421        11\n\n    accuracy                         0.9000        30\n   macro avg     0.9318    0.8636    0.8845        30\nweighted avg     0.9136    0.9000    0.8958        30\n",
+    "roc_auc": 0.9713,
+    "brier_score": 0.0917
+  }
+}

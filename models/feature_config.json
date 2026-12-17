@@ -1,0 +1,8 @@
+{
+  "model_name": "facebook/esm2_t6_8M_UR50D",
+  "max_residues_per_window": 1022,
+  "long_seq_strategy": "chunk",
+  "batch_size": 8,
+  "pooling": "residue_mean",
+  "embedding_dim": 320
+}

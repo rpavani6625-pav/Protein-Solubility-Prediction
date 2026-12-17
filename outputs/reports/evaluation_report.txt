@@ -1,0 +1,41 @@
+============================================================
+PROTEIN SOLUBILITY PREDICTION - MODEL EVALUATION REPORT
+============================================================
+Selected Model Variant : LinearSVC(C=5.0, class_weight=None)
+Calibration Method     : Platt scaling (CalibratedClassifierCV sigmoid, cv=3)
+ESM-2 Feature Model    : facebook/esm2_t6_8M_UR50D
+Embedding Dimension    : 16
+Long Sequence Strategy : chunk
+
+--- VALIDATION SET METRICS (Model Selection) ---
+  Samples   : 30
+  Accuracy  : 0.9667
+  Precision : 1.0000
+  Recall    : 0.9231
+  F1-score  : 0.9600
+  ROC-AUC   : 0.9819
+  Brier     : 0.0775
+
+--- TEST SET METRICS (Untouched Final Evaluation) ---
+  Samples   : 30
+  Accuracy  : 0.9000
+  Precision : 1.0000
+  Recall    : 0.7273
+  F1-score  : 0.8421
+  ROC-AUC   : 0.9713
+  Brier     : 0.0917
+
+Test Set Classification Report:
+              precision    recall  f1-score   support
+
+   Insoluble     0.8636    1.0000    0.9268        19
+     Soluble     1.0000    0.7273    0.8421        11
+
+    accuracy                         0.9000        30
+   macro avg     0.9318    0.8636    0.8845        30
+weighted avg     0.9136    0.9000    0.8958        30
+
+Note on Calibration:
+  Predicted probabilities are calibrated using Platt scaling (sigmoid calibration)
+  via cross-validation. A high confidence score reflects statistical agreement with
+  training patterns and is NOT a guarantee of biological or experimental correctness.

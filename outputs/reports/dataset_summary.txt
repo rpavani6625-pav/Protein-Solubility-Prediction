@@ -1,0 +1,48 @@
+============================================================
+PROTEIN SOLUBILITY DATASET SUMMARY REPORT
+============================================================
+Total validated records across all splits: 71,421
+
+Cross-split sequence overlap:
+  train <-> valid (before removal): 0
+  train <-> test  (before removal): 0
+  valid <-> test                  : 0
+
+--- TRAIN SPLIT ---
+  Initial rows                 : 62,478
+  Final valid rows             : 62,478
+  Missing rows removed         : 0
+  Invalid labels removed       : 0
+  Invalid sequences removed    : 0
+  Duplicates removed           : 0
+  Leakage rows removed         : 0
+  Soluble (1)                  : 26,075 (41.73%)
+  Insoluble (0)                : 36,403 (58.27%)
+  Sequence length (min/med/max): 19 / 275 / 1691
+  Sequences > 1022 AA (chunked): 261
+
+--- VALID SPLIT ---
+  Initial rows                 : 6,942
+  Final valid rows             : 6,942
+  Missing rows removed         : 0
+  Invalid labels removed       : 0
+  Invalid sequences removed    : 0
+  Duplicates removed           : 0
+  Leakage rows removed         : 0
+  Soluble (1)                  : 2,897 (41.73%)
+  Insoluble (0)                : 4,045 (58.27%)
+  Sequence length (min/med/max): 27 / 275 / 1696
+  Sequences > 1022 AA (chunked): 46
+
+--- TEST SPLIT ---
+  Initial rows                 : 2,001
+  Final valid rows             : 2,001
+  Missing rows removed         : 0
+  Invalid labels removed       : 0
+  Invalid sequences removed    : 0
+  Duplicates removed           : 0
+  Leakage rows removed         : 0
+  Soluble (1)                  : 1,000 (49.98%)
+  Insoluble (0)                : 1,001 (50.02%)
+  Sequence length (min/med/max): 34 / 260 / 1697
+  Sequences > 1022 AA (chunked): 19

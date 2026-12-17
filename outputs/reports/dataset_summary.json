@@ -1,0 +1,73 @@
+{
+  "splits": {
+    "train": {
+      "split": "train",
+      "initial_rows": 62478,
+      "missing_rows_removed": 0,
+      "invalid_label_rows_removed": 0,
+      "invalid_sequence_rows_removed": 0,
+      "conflicting_duplicate_rows_removed": 0,
+      "exact_duplicates_removed": 0,
+      "final_rows": 62478,
+      "leakage_rows_removed": 0,
+      "soluble_count": 26075,
+      "insoluble_count": 36403,
+      "soluble_ratio": 0.4173,
+      "insoluble_ratio": 0.5827,
+      "seq_length_min": 19,
+      "seq_length_median": 275.0,
+      "seq_length_mean": 298.64,
+      "seq_length_p95": 567.0,
+      "seq_length_max": 1691,
+      "sequences_over_1022": 261
+    },
+    "valid": {
+      "split": "valid",
+      "initial_rows": 6942,
+      "missing_rows_removed": 0,
+      "invalid_label_rows_removed": 0,
+      "invalid_sequence_rows_removed": 0,
+      "conflicting_duplicate_rows_removed": 0,
+      "exact_duplicates_removed": 0,
+      "final_rows": 6942,
+      "leakage_rows_removed": 0,
+      "soluble_count": 2897,
+      "insoluble_count": 4045,
+      "soluble_ratio": 0.4173,
+      "insoluble_ratio": 0.5827,
+      "seq_length_min": 27,
+      "seq_length_median": 275.0,
+      "seq_length_mean": 301.51,
+      "seq_length_p95": 574.9499999999998,
+      "seq_length_max": 1696,
+      "sequences_over_1022": 46
+    },
+    "test": {
+      "split": "test",
+      "initial_rows": 2001,
+      "missing_rows_removed": 0,
+      "invalid_label_rows_removed": 0,
+      "invalid_sequence_rows_removed": 0,
+      "conflicting_duplicate_rows_removed": 0,
+      "exact_duplicates_removed": 0,
+      "final_rows": 2001,
+      "leakage_rows_removed": 0,
+      "soluble_count": 1000,
+      "insoluble_count": 1001,
+      "soluble_ratio": 0.4998,
+      "insoluble_ratio": 0.5002,
+      "seq_length_min": 34,
+      "seq_length_median": 260.0,
+      "seq_length_mean": 296.75,
+      "seq_length_p95": 636.0,
+      "seq_length_max": 1697,
+      "sequences_over_1022": 19
+    }
+  },
+  "cross_split_overlap": {
+    "train_valid_overlap_before_removal": 0,
+    "train_test_overlap_before_removal": 0,
+    "valid_test_overlap": 0
+  },
+  "total_records": 71421
+}
